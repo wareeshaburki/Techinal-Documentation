@@ -1,1 +1,1 @@
-# Techinal-Documentation
+# Technical-Documentation
