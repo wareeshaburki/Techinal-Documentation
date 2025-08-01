@@ -1,20 +1,14 @@
 @media (max-width: 768px) {
     #navbar {
         width: 100%;
-        /* Make navbar full-width */
         position: relative;
-        /* Change positioning */
         display: flex;
-        /* Display as flex container */
         flex-direction: column;
-        /* Stack links vertically */
     }
 
     #main-doc {
         margin-left: 0;
-        /* Remove margin for small screens */
         padding: 10px;
-        /* Adjust padding */
     }
 }
 
